@@ -1,0 +1,63 @@
+{
+  "auto_merge_performed": false,
+  "campaign_id": "G005_WORKFLOW2_TOY",
+  "completed_at": "2026-05-31T19:32:15Z",
+  "current_micro_attempt": 0,
+  "current_phase_id": null,
+  "driver": "ralph_local_toy_v1",
+  "external_providers_called": false,
+  "lane": "green",
+  "last_event_id": 9,
+  "network_used": false,
+  "phases": [
+    {
+      "artifacts": {
+        "handoff": "phases/P01_CREATE_TOY_DOC_A/handoff.md",
+        "review": "phases/P01_CREATE_TOY_DOC_A/review.md",
+        "spec": "phases/P01_CREATE_TOY_DOC_A/spec.md",
+        "verdict": "phases/P01_CREATE_TOY_DOC_A/verdict.json"
+      },
+      "completed_at": "2026-05-31T19:32:15Z",
+      "output_path": "docs/toy_workflow2/phase_a.md",
+      "phase_id": "P01_CREATE_TOY_DOC_A",
+      "started_at": "2026-05-31T19:32:15Z",
+      "status": "PASS",
+      "title": "Create toy Workflow 2 document A"
+    },
+    {
+      "artifacts": {
+        "handoff": "phases/P02_CREATE_TOY_DOC_B/handoff.md",
+        "review": "phases/P02_CREATE_TOY_DOC_B/review.md",
+        "spec": "phases/P02_CREATE_TOY_DOC_B/spec.md",
+        "verdict": "phases/P02_CREATE_TOY_DOC_B/verdict.json"
+      },
+      "completed_at": "2026-05-31T19:32:15Z",
+      "output_path": "docs/toy_workflow2/phase_b.md",
+      "phase_id": "P02_CREATE_TOY_DOC_B",
+      "started_at": "2026-05-31T19:32:15Z",
+      "status": "PASS",
+      "title": "Create toy Workflow 2 document B"
+    },
+    {
+      "artifacts": {
+        "handoff": "phases/P03_CREATE_TOY_SUMMARY/handoff.md",
+        "review": "phases/P03_CREATE_TOY_SUMMARY/review.md",
+        "spec": "phases/P03_CREATE_TOY_SUMMARY/spec.md",
+        "verdict": "phases/P03_CREATE_TOY_SUMMARY/verdict.json"
+      },
+      "completed_at": "2026-05-31T19:32:15Z",
+      "output_path": "docs/toy_workflow2/summary.md",
+      "phase_id": "P03_CREATE_TOY_SUMMARY",
+      "started_at": "2026-05-31T19:32:15Z",
+      "status": "PASS",
+      "title": "Create toy Workflow 2 summary"
+    }
+  ],
+  "run_id": "2026-05-31T193215Z_G005_WORKFLOW2_TOY",
+  "schema_version": "frontier-run-state-v3",
+  "started_at": "2026-05-31T19:32:15Z",
+  "status": "COMPLETED",
+  "stop_requested": false,
+  "updated_at": "2026-05-31T19:32:15Z",
+  "workflow": "workflow2"
+}

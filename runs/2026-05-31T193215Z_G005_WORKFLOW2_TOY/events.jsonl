@@ -1,0 +1,9 @@
+{"campaign_id": "G005_WORKFLOW2_TOY", "event": "RUN_INIT", "event_id": 1, "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "PHASE_START", "event_id": 2, "phase_id": "P01_CREATE_TOY_DOC_A", "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "PHASE_PASS", "event_id": 3, "output_path": "docs/toy_workflow2/phase_a.md", "phase_id": "P01_CREATE_TOY_DOC_A", "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "PHASE_START", "event_id": 4, "phase_id": "P02_CREATE_TOY_DOC_B", "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "PHASE_PASS", "event_id": 5, "output_path": "docs/toy_workflow2/phase_b.md", "phase_id": "P02_CREATE_TOY_DOC_B", "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "PHASE_START", "event_id": 6, "phase_id": "P03_CREATE_TOY_SUMMARY", "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "PHASE_PASS", "event_id": 7, "output_path": "docs/toy_workflow2/summary.md", "phase_id": "P03_CREATE_TOY_SUMMARY", "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "RUN_COMPLETE", "event_id": 8, "timestamp": "2026-05-31T19:32:15Z"}
+{"event": "STOP_WRITTEN", "event_id": 9, "reason": "completed", "timestamp": "2026-05-31T19:32:15Z"}
