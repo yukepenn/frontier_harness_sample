@@ -1,0 +1,13 @@
+{
+  "project": "frontier_harness_sample",
+  "profile": "generic",
+  "template_version": "3.0.0",
+  "requires_human_review": true,
+  "auto_merge": false,
+  "hooks": {
+    "pre_tool_use": ".claude/hooks/pre-tool-use.sh",
+    "post_tool_use": ".claude/hooks/post-tool-use.sh",
+    "stop": ".claude/hooks/stop-hook.sh",
+    "notification": ".claude/hooks/notification.sh"
+  }
+}

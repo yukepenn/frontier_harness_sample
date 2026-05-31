@@ -1,0 +1,13 @@
+# frontier-verify
+
+Use this skill to verify that a change is ready for review.
+
+## Checklist
+
+- Scope matches the active campaign or spec.
+- Validation commands were run and recorded.
+- Generated artifacts are intentional.
+- No secrets, credentials, or machine-local paths were added.
+- Human review requirements for profile `generic` are satisfied.
+- Lane-specific checks in `frontier.yaml` are recorded.
+- Canary checks are run for yellow and red lanes when configured.

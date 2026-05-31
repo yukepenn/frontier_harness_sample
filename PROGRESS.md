@@ -1,0 +1,7 @@
+# Progress
+
+Project: `frontier_harness_sample`
+
+## Log
+
+- `2026-05-31T19:00:12+00:00`: Frontier Harness scaffold generated with profile `generic`.
